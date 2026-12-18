@@ -1,0 +1,12 @@
+# مخازن گیت‌هاب یا لینک‌های مستقیم سابسکریپشن (Raw) را اینجا وارد کنید.
+# برنامه علاوه بر این لیست، به صورت خودکار مخازن جدید و آپدیت‌شده V2Ray را هم از گیت‌هاب پیدا می‌کند!
+# فرمت‌های مجاز:
+#   owner/repo
+#   https://github.com/owner/repo
+#   https://raw.githubusercontent.com/owner/repo/main/sub.txt
+
+barry-far/V2ray-Config
+0xRadikal/Free-v2ray-Configs
+hamedcode/port-based-v2ray-configs
+mehdirzfx/v2ray-sub
+mahdibland/V2RayAggregator

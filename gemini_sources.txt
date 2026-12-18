@@ -1,0 +1,19 @@
+# مخازن و لینک‌های اختصاصی کانفیگ‌های V2Ray مخصوص جمینای (Gemini-Unlocked)
+# لینک‌های مستقیم raw هیچ محدودیت API گیت‌هاب ندارند و خیلی سریع دانلود می‌شوند.
+# می‌توانید مخازن جدید (owner/repo) یا لینک‌های raw دیگر را هم اضافه کنید.
+
+# pashadolf/Eternal-Sub (آپدیت روزانه - تست‌شده برای Gemini)
+https://raw.githubusercontent.com/pashadolf/Eternal-Sub/main/Github-Gemini-plain.txt
+https://raw.githubusercontent.com/pashadolf/Eternal-Sub/main/gemini-sub.txt
+
+# m-eti/gemini-v2configs (کانفیگ‌های V2Ray مخصوص جمینای)
+https://raw.githubusercontent.com/m-eti/gemini-v2configs/main/sub_plain.txt
+https://raw.githubusercontent.com/m-eti/gemini-v2configs/main/sub.txt
+
+# wenxig/alvin9999-sub (کانفیگ‌های AI / Gemini / ChatGPT)
+https://raw.githubusercontent.com/wenxig/alvin9999-sub/main/data/sub.txt
+
+# m-hesam-moradian/gemini-filter (فیلترشده برای دسترسی Gemini و اولویت آمریکا)
+https://raw.githubusercontent.com/m-hesam-moradian/gemini-filter/main/all_ok.txt
+https://raw.githubusercontent.com/m-hesam-moradian/gemini-filter/main/top50.txt
+https://raw.githubusercontent.com/m-hesam-moradian/gemini-filter/main/shadowsocks.txt
